@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="system-ui, sans-serif">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04150a"/><stop offset="1" stop-color="#0a2e18"/></linearGradient></defs>
+<rect width="880" height="480" fill="url(#fundo)"/>
+<text x="60" y="48" fill="#ecfdf5" font-size="24" font-weight="700">Pirâmide de energia da cadeia alimentar</text>
+<text x="60" y="74" fill="#86c79a" font-size="14">a cada nível, só cerca de 10% da energia passa adiante (escala logarítmica)</text>
+<rect x="230" y="110" width="560.00" height="52" rx="12" fill="#22c55e"/>
+<text x="218" y="142" fill="#ecfdf5" font-size="16" font-weight="700" text-anchor="end">capim </text>
+<text x="802.00" y="142" fill="#bbf7d0" font-size="15">10.000 unidades</text>
+<rect x="230" y="182" width="420.00" height="52" rx="12" fill="#84cc16"/>
+<text x="218" y="214" fill="#ecfdf5" font-size="16" font-weight="700" text-anchor="end">gafanhoto </text>
+<text x="662.00" y="214" fill="#bbf7d0" font-size="15">1.000 unidades</text>
+<rect x="230" y="254" width="280.00" height="52" rx="12" fill="#eab308"/>
+<text x="218" y="286" fill="#ecfdf5" font-size="16" font-weight="700" text-anchor="end">sapo </text>
+<text x="522.00" y="286" fill="#bbf7d0" font-size="15">100 unidades</text>
+<rect x="230" y="326" width="140.00" height="52" rx="12" fill="#f97316"/>
+<text x="218" y="358" fill="#ecfdf5" font-size="16" font-weight="700" text-anchor="end">cobra </text>
+<text x="382.00" y="358" fill="#bbf7d0" font-size="15">10 unidades</text>
+<text x="60" y="424" fill="#86c79a" font-size="14">capim → gafanhoto → sapo → cobra: o resto da energia vira calor, movimento e fezes.</text>
+</svg>
